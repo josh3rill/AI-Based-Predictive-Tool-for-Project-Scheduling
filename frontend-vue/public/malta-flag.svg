@@ -1,0 +1,15 @@
+<svg width="48" height="32" viewBox="0 0 48 32" xmlns="http://www.w3.org/2000/svg">
+  <!-- Malta Flag: White (left) and Red (right) with George Cross in top left -->
+  <rect width="24" height="32" fill="#FFFFFF"/>
+  <rect x="24" width="24" height="32" fill="#CE1126"/>
+  
+  <!-- George Cross - simplified representation -->
+  <g transform="translate(4,4)">
+    <!-- Cross outline -->
+    <rect x="6" y="2" width="4" height="12" fill="#8B0000"/>
+    <rect x="2" y="6" width="12" height="4" fill="#8B0000"/>
+    <!-- Cross center -->
+    <rect x="7" y="3" width="2" height="10" fill="#FFFFFF"/>
+    <rect x="3" y="7" width="10" height="2" fill="#FFFFFF"/>
+  </g>
+</svg>
